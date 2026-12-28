@@ -1,6 +1,6 @@
 module go.withmatt.com/connect-brotli
 
-go 1.18
+go 1.20
 
 require (
 	connectrpc.com/connect v1.16.2
